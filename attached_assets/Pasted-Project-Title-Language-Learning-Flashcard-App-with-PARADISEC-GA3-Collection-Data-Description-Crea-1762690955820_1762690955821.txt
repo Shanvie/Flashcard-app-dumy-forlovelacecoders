@@ -1,0 +1,84 @@
+Project Title: Language Learning Flashcard App with PARADISEC GA3 Collection Data
+
+Description:
+Create a modern, responsive flashcard application that uses linguistic data from the PARADISEC GA3 collection (https://catalog.paradisec.org.au/collections/GA3). The app should help users learn and practice language materials through an interactive flashcard system.
+
+Core Requirements:
+
+1. Data Integration:
+Fetch and parse data from the PARADISEC GA3 collection API/webpage
+Extract relevant information including:
+Item titles and descriptions
+Audio file references (if available)
+Metadata (language, speaker, context)
+Transcriptions or translations where available
+Store data in a structured format (JSON or database)
+2. Flashcard Features:
+Card Structure:
+
+Front side: Display word/phrase in source language
+Back side: Show translation, transcription, or description
+Include audio playback button if audio files are available
+Display metadata (collection item ID, speaker info)
+Study Modes:
+
+Browse mode: Navigate through all cards sequentially
+Quiz mode: Test knowledge with randomized cards
+Practice mode: Focus on difficult or starred cards
+3. User Interface:
+Clean, minimalist design with card-flip animation
+Progress tracker showing cards studied/remaining
+Filter options by:
+Specific items from the collection
+Difficulty level
+Date added
+Search functionality to find specific terms
+4. Technical Stack:
+Frontend: HTML, CSS (with Tailwind or Bootstrap), JavaScript (React or Vue.js preferred)
+Backend: Node.js with Express or Python with Flask
+Database: SQLite or JSON file storage for simplicity
+API Integration: Fetch or Axios for API calls
+5. Key Features to Implement:
+Spaced Repetition Algorithm: Track card performance and schedule reviews
+Progress Saving: Local storage or user accounts to save progress
+Responsive Design: Works on desktop, tablet, and mobile
+Offline Mode: Cache cards for offline study
+Export/Import: Allow users to export their progress or import additional card sets
+6. Data Handling Instructions:
+Check if PARADISEC has an API endpoint; if not, implement web scraping
+Handle pagination (the URL shows items_per_page=100)
+Create a data model that maps collection items to flashcards
+Include error handling for missing data fields
+7. Additional Features:
+Statistics dashboard showing learning progress
+Daily study goals and streaks
+Keyboard shortcuts for card navigation (spacebar to flip, arrow keys to navigate)
+Dark mode toggle
+Print option for physical flashcards
+8. File Structure:
+text
+
+/flashcard-app
+  /src
+    /components
+      - FlashCard.js
+      - CardDeck.js
+      - ProgressBar.js
+    /data
+      - dataFetcher.js
+      - cardManager.js
+    /styles
+      - main.css
+  /public
+    - index.html
+  - package.json
+  - README.md
+Important Notes:
+
+Respect PARADISEC's terms of use and attribution requirements
+Include proper citations for the GA3 collection
+Implement rate limiting if scraping to avoid overloading their servers
+Add a credit section acknowledging PARADISEC as the data source
+Expected Output:
+A fully functional web application that transforms the PARADISEC GA3 collection into an interactive language learning tool with flashcards, making the linguistic materials more accessible for study and practice.
+
